@@ -51,17 +51,12 @@
   #content{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;
     padding:calc(18px + env(safe-area-inset-top)) 22px calc(20px + env(safe-area-inset-bottom))}
 
-  .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
   .brand{display:flex;align-items:center;gap:9px}
   .dot{width:22px;height:22px;border-radius:50%;
     background:radial-gradient(120% 120% at 32% 24%,#ffe08a,#ff8a1f 46%,#ff2f4d 100%);
     box-shadow:0 0 14px rgba(255,120,40,.5)}
   .brand span{font-size:12.5px;font-weight:800;letter-spacing:.28em;color:rgba(255,255,255,.86);
     text-transform:uppercase}
-  .chip{font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
-    color:#ffd9b0;padding:6px 11px;border-radius:999px;
-    border:1px solid rgba(255,170,90,.42);background:rgba(20,12,6,.45);
-    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 
   .mid{margin-top:auto;margin-bottom:26px;max-width:100%}
   h1{margin:0;font-size:clamp(30px,11vw,48px);line-height:1.02;font-weight:900;
@@ -130,10 +125,7 @@
     <div id="scrim"></div>
 
     <div id="content">
-      <div class="top">
-        <div class="brand"><div class="dot"></div><span id="brandText">XAVO</span></div>
-        <div class="chip">Free Demo</div>
-      </div>
+      <div class="brand"><div class="dot"></div><span id="brandText">XAVO</span></div>
 
       <div class="mid">
         <h1 id="titleText">FORTUNE<br><span class="accent">GARUDA</span></h1>
